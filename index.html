@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeMyGig - Software Company Lagos</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; }
+    header { background:#1a1a1a; color:#fff; padding:20px; text-align:center; }
+    nav a { color:#fff; margin:0 15px; text-decoration:none; }
+    section { padding:40px; }
+    .services, .reviews, .contact, .photos, .map { background:#f9f9f9; margin:20px 0; padding:20px; border-radius:8px; }
+    footer { background:#1a1a1a; color:#fff; text-align:center; padding:15px; }
+    .btn { display:inline-block; padding:10px 20px; background:#007bff; color:#fff; border-radius:5px; text-decoration:none; }
+    img { max-width:100%; height:auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CodeMyGig</h1>
+    <p>Website Designer & Software Company - Lagos</p>
+    <nav>
+      <a href="#overview">Overview</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#map">Map</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="overview">
+    <h2>Overview</h2>
+    <p>CodeMyGig is a 5.0-rated software company based in Lekki Phase 1, Lagos. We specialize in application development, mobile apps, websites, and AI agent building.</p>
+  </section>
+
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Application Development</li>
+      <li>Mobile App Development</li>
+      <li>Software Development</li>
+      <li>Website Development</li>
+      <li>AI Agent Building</li>
+    </ul>
+  </section>
+
+  <section id="reviews" class="reviews">
+    <h2>Customer Reviews</h2>
+    <p>⭐ 5.0 (11 Reviews)</p>
+    <p>"Professional and reliable team!"</p>
+    <p>"Delivered our project on time with great quality."</p>
+  </section>
+
+  <section id="gallery" class="photos">
+    <h2>Photo Gallery</h2>
+    <div style="display:flex; gap:15px; flex-wrap:wrap;">
+      <img src="photo1.jpg" alt="Office view" style="width:30%; border-radius:8px;">
+      <img src="photo2.jpg" alt="Team working" style="width:30%; border-radius:8px;">
+      <img src="photo3.jpg" alt="Project showcase" style="width:30%; border-radius:8px;">
+    </div>
+  </section>
+
+  <section id="map" class="map">
+    <h2>Find Us</h2>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.999999!2d3.450000!3d6.450000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf5f123456789%3A0xabcdef123456789!2sCodeMyGig%20-%20Website%20Designer%20and%20Software%20Company%20Lagos!5e0!3m2!1sen!2sng!4v1710000000000"
+      width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Plot 1 Block, Marwa Busstop, 128 Remi Olowude St, Lekki Phase 1, Lagos</p>
+    <p>📞 <a href="tel:08142064474">0814 206 4474</a></p>
+    <p>💬 <a href="https://wa.me/2348142064474" class="btn">WhatsApp Us</a></p>
+    <p>🌐 <a href="#" class="btn">Visit Website</a></p>
+  </section>
+
+  <section id="contact-form" class="contact">
+    <h2>Send Us a Message</h2>
+    <form action="https://formspree.io/f/yourformid" method="POST" style="max-width:500px;">
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" required style="width:100%; padding:10px; margin-bottom:10px;"><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required style="width:100%; padding:10px; margin-bottom:10px;"><br>
+
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="5" required style="width:100%; padding:10px; margin-bottom:10px;"></textarea><br>
+
+      <button type="submit" style="padding:10px 20px; background:#007bff; color:#fff; border:none; border-radius:5px;">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 CodeMyGig. All rights reserved.</p>
+  </footer>
+</body>
+</html>
